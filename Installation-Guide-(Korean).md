@@ -36,7 +36,7 @@ vagrant ssh
 ````
 
 또한 Vagrantfile 내의 config.vm.network "private_network" 속성의 ip를 이용해서 putty와 같은 ssh 접속 프로그램을 사용하여 연결 할 수 있습니다.
-기본 username은 *vagrant* 입니다. 그리고 ssh client에서 .vagrant/machines/default/virtualbox 내의 private_key를 이용해야합니다. 
+**기본 username은 *vagrant* 입니다. 그리고 ssh client에서 .vagrant/machines/default/virtualbox 내의 private_key를 이용해야합니다. **
 Vagrantfile에서 아래와 같은 내부 아이피 주소를 찾아 해당 주소로 연결하면 됩니다.
 ````
 // example in Vagrantfile
