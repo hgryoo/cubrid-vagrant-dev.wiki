@@ -73,7 +73,12 @@ CUBRID 소스 폴더 내에서
 `git rev-list --count HEAD`
 을 입력한 후 출력되는 결과를 VERSION 파일의 끝에 적어줍니다.
 ````
-//예시
+cd cubrid
+git rev-list --count HEAD
+====
+8356
+
+//예시: VERSION 파일
 10.2.0.8356
 ````
 
