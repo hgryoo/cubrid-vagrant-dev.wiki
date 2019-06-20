@@ -65,8 +65,10 @@ chocolatey에서 설치되는 항목들
 
 ### 설치 및 사용 방법
 사용 방법은 Linux 환경과 마찬가지로 간단합니다. Vagrantfile이 있는 해당 환경의 폴더에서 다음의 커맨드를 입력합니다.
-`cd windows`
-`vagrant up`
+````
+cd windows
+vagrant up
+````
 
 모든 설치과정이 완료된 후 다음을 입력하면 원격데스크톱으로 접속이 가능합니다.
 ````
