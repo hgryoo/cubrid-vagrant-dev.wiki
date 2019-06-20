@@ -52,17 +52,6 @@ cd hgryoo_cubrid
 
 ## Windows
 
-### 설치 항목
-* chocolatey: Windows용 Package Manager
-* Oralce JDK8
-* Visual Studio 2017 (including dependent modules to install CUBRID)
-
-chocolatey에서 설치되는 항목들
-* jdk8
-* cmake
-* winflexbison
-* wixtoolset (msi 설치)
-
 ### 설치 및 사용 방법
 사용 방법은 Linux 환경과 마찬가지로 간단합니다. Vagrantfile이 있는 해당 환경의 폴더에서 다음의 커맨드를 입력합니다.
 ````
@@ -90,3 +79,13 @@ CUBRID 소스 폴더에서 powershell을 실행하여 다음의 빌드 커맨드
 ````
 win/build.bat /out ${OUTPUT_DIR} dist
 ````
+### 참고: 설치될 항목
+* chocolatey: Windows용 Package Manager
+* Oralce JDK8
+* Visual Studio 2017 (including dependent modules to install CUBRID)
+
+chocolatey에서 설치되는 항목들
+* jdk8
+* cmake
+* winflexbison
+* wixtoolset (msi 설치)
