@@ -64,7 +64,8 @@ vagrant up
 //id, password 모두 vagrant
 vagrant rdp
 ````
-
+> MAC host의 경우 별도의 RDP Client가 설치되어야 한다.  
+> https://apps.apple.com/us/app/microsoft-remote-desktop/id1295203466?mt=12
 ### 빌드 방법
 빌드를 수행하기 전에 CUBRID 소스 폴더 내의 VERSION을 수정해야 합니다.
 CUBRID 소스 폴더 내에서
