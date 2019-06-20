@@ -66,6 +66,7 @@ vagrant rdp
 ````
 > MAC host의 경우 별도의 RDP Client가 설치되어야 한다.  
 > https://apps.apple.com/us/app/microsoft-remote-desktop/id1295203466?mt=12
+
 ### 빌드 방법
 빌드를 수행하기 전에 CUBRID 소스 폴더 내의 VERSION을 수정해야 합니다.
 CUBRID 소스 폴더 내에서
@@ -80,6 +81,7 @@ CUBRID 소스 폴더에서 powershell을 실행하여 다음의 빌드 커맨드
 ````
 win/build.bat /out ${OUTPUT_DIR} dist
 ````
+
 ### 참고: 설치될 항목
 * chocolatey: Windows용 Package Manager
 * Oralce JDK8
@@ -90,3 +92,10 @@ chocolatey에서 설치되는 항목들
 * cmake
 * winflexbison
 * wixtoolset (msi 설치)
+
+## 보고된 문제
+- 문제: Windows 환경에서 설치 스크립트의 출력이 너무 많아 필요한 모든 항목을 설치하지 않고 생략되는 현상
+- 해결방법: vagrant rdp로 직접 접속하여 C:\vagrant 폴더 내의 설치 스크립트를 다시 구동합니다. (administration 권한으로 powershell을 열어 setup_windows.ps1, install_software.ps1 순서로 구동)
+
+- 문제: Windows 환경에서 재부팅 되는 현상
+- 해결방법: TBD
