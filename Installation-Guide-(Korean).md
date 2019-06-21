@@ -17,7 +17,7 @@ git clone https://github.com/hgryoo/cubrid-vagrant-dev cub_env
 cd cub_env
 ````
 
-git이 설치되어 있다면 위와 같이 입력하여 가져올 수 있습니다. 
+git이 설치되어 있다면 위와 같이 입력하여 환경 구성을 위한 스크립트를 쉽게 가져올 수 있습니다. 
 git이 설치되어 있지 않더라도 https://github.com/hgryoo/cubrid-vagrant-dev에서 소스를 직접 다운받을 수 있습니다.
 
 ## Centos, Ubuntu
@@ -64,8 +64,7 @@ vagrant up
 //id, password 모두 vagrant
 vagrant rdp
 ````
-> MAC host의 경우 별도의 RDP Client가 설치되어야 한다.  
-> https://apps.apple.com/us/app/microsoft-remote-desktop/id1295203466?mt=12
+> RDP Client가 내장되어 있지 않다면, 별도의 RDP Client를 설치해야 합니다. e.g.) Mac, Linux
 
 ### 빌드 방법
 빌드를 수행하기 전에 CUBRID 소스 폴더 내의 VERSION을 수정해야 합니다.
@@ -78,7 +77,7 @@ git rev-list --count HEAD
 ====
 8356
 
-//예시: VERSION 파일
+//VERSION 파일 예시
 10.2.0.8356
 ````
 
